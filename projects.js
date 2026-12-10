@@ -229,9 +229,31 @@ const projects = [
   {
     title: "RC Crawler",
     category: "Work In Progress",
-    summary: "A mostly 3D printed RC Crawler, including a high reduction gearbox, solid axle suspension, ESP32 remote controlled over ESP-NOW.",
-    details: "A low geared RC crawler for crawling over off-road terrain. maybe about 10% done.",
-    challenges: "Designing gears (bevel and spur) to be strong enough and also 3D printable was difficult, especially making something similar to a keyway so that the gears grip the axles and driveshafts. Designing the suspension and steering in a way that allowed the brass U-joints to still work was also new to me."
+    summary: "A mostly 3D printed RC Crawler, including a high reduction gearbox, solid axle suspension, ESP32 controller via WiFi.",
+    details: "A low geared RC crawler for crawling over off-road terrain. maybe about 30% done. The goal is to have an RC car with many sensors that connect to a Java program. The program takes this data and uses it to reveal issues with driving and hardware, in hopes of improving the speed at which the car can go around an obstacle course.",
+    challenges: "Designing gears (bevel and spur) to be strong enough and also 3D printable was difficult, especially making something similar to a keyway so that the gears grip the axles and driveshafts. Designing the suspension and steering in a way that allowed the brass U-joints to still work was also new to me.",
+    
+    media: [
+      {
+        type: "image",
+        src: "images/rcCrawler/1.png"
+      },
+    ]
+  },
+
+  {
+    title: "RC Crawler Statistic Analysis Program",
+    category: "Work In Progress",
+    date: "2026",
+    details: "A program that connects wirelessly to an RC crawler, and tracks and saves data as you drive the crawler through a course. This data can then be reviewed afterwards and compared to other runs of the same course. Data may include: speed, angles, motor strain, throttle,etc. This data can then be used to improve the time it takes to complete the course, or show weaknesses in the car's design, such as gearing, traction, etc.",
+    media: [
+      {
+        type: "image",
+        src: "images/rcAnalysis/1.png"
+      },
+    ]
+    
+
   },
 
   {
@@ -346,7 +368,7 @@ const projects = [
 
   {
     title: "GNOME Sticky Note Extension",
-    summary: "A simple note taking extension that makes a few expandable sticky notes pop up when you hover over them",
+    summary: "A simple note taking extension that makes a few expandable sticky notes pop up when you hover over them. VERY HEAVY USE OF AI",
     category: "",
     date: "2026",
     media: [
@@ -357,7 +379,7 @@ const projects = [
     ],
     details: "I wanted a sticky note taking app that is always on top, so that I can see it no matter what I have open. The GNOME interface has a bar that is always visible that has things like the time and battery percentage, so this is a good spot to include my sticky notes. No other extension already does exactly what I want. This was my first java script program. I used what I knew from Java and python and tried my best. I used AI a lot with this one, which normally I don't like doing, but it was helpful as it helped me learn. ",
     challenges: "I have never made a GNOME extension, or made anything in javascript, so it was a big change for me. I used AI to both code a lot and help me learn what things are doing, along with the official guide for GNOME extensions, link below.",
-    outcome: "I have sticky notes that are always on top, and a little more understanding of javascript. My next extension I'll have a better idea of where to start.",
+    outcome: "I have sticky notes that are always on top, and a little more understanding of javascript. My next extension I'll have a better idea of where to start, and do more of the coding on my own.",
       resources: [
       {
         name: "GJS Guide",
